@@ -1,0 +1,37 @@
+[
+    {
+        "id": 1,
+        "title": "Case Study One",
+        "description": "This case study explores the impact of our services on client X, detailing the challenges faced and the solutions provided.",
+        "image": "images/case-study-one.jpg",
+        "date": "2023-01-15"
+    },
+    {
+        "id": 2,
+        "title": "Case Study Two",
+        "description": "In this case study, we analyze the results achieved for client Y, highlighting key metrics and outcomes.",
+        "image": "images/case-study-two.jpg",
+        "date": "2023-02-20"
+    },
+    {
+        "id": 3,
+        "title": "Case Study Three",
+        "description": "This case study focuses on the innovative strategies implemented for client Z, showcasing the effectiveness of our approach.",
+        "image": "images/case-study-three.jpg",
+        "date": "2023-03-10"
+    },
+    {
+        "id": 4,
+        "title": "Case Study Four",
+        "description": "An in-depth look at the collaboration with client A, detailing the project timeline and deliverables.",
+        "image": "images/case-study-four.jpg",
+        "date": "2023-04-05"
+    },
+    {
+        "id": 5,
+        "title": "Case Study Five",
+        "description": "This case study reviews the successful implementation of our solutions for client B, including feedback and testimonials.",
+        "image": "images/case-study-five.jpg",
+        "date": "2023-05-15"
+    }
+]

@@ -1,0 +1,348 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+
+body {
+    font-family: "Space Grotesk", sans-serif;
+    box-sizing: border-box;
+}
+
+#hero {
+    background-color: #fafafa;
+    padding: 50px;
+    width: 90vw;
+    margin: auto;
+    border-radius: 50px;
+    display: flex;
+}
+
+#hero img {
+
+    width: 37%;
+    height: 20%;
+    margin-right: 100px;
+    margin-bottom: 0%;
+}
+
+#hero h1 {
+    font-size: 2.5em;
+    margin-bottom: -110px;
+    margin-left: 30px;
+    margin-top: -2px;
+}
+
+#hero p {
+    font-size: 1em;
+    line-height: 1.6;
+    margin-left: 30px;
+    width: 98%;
+}
+
+#hero-text {
+    height: 20%;
+
+}
+
+#journey-header {
+    font-weight: 500;
+    font-size: 40px;
+    background-color: #B9FF66;
+    width: 252px;
+    height: 51px;
+    align-items: center;
+    padding: 0 7px;
+    border-radius: 7px;
+    margin-top: 102px;
+    margin-bottom: 0px;
+}
+
+#journey-subheader {
+    position: relative;
+    left: 40%;
+    font-size: 18px;
+    font-weight: 400;
+    width: 720px;
+    height: 69px;
+    margin-top: -74px;
+}
+
+.year {
+    font-size: 3em;
+    font-weight: 700;
+    position: relative;
+    top: 121px;
+}
+
+#journey .stages {
+    align-items: center;
+    padding: 50px;
+    gap: 77px;
+    display: flex;
+    width: 600px;
+    height: 310px;
+    background: #191A23;
+    border-radius: 45px;
+    margin-left: 190px;
+    color: white;
+}
+
+.unique {
+    margin-left: 50%;
+}
+
+img[src="./images/long.webp"] {
+    height: 267px;
+    margin-top: 11%;
+}
+
+
+#ring2 {
+    position: absolute;
+    top: 343%;
+    left: 80%;
+    z-index: -1;
+    transform: scale(1.5);
+}
+
+#ring1 {
+    position: absolute;
+    top: 269%;
+    left: 0%;
+    z-index: -1;
+    transform: scale(1.5);
+}
+
+
+:root {
+    --accent-color: #B9FF66;
+    --text-color: #111;
+    --bg-color: #fff;
+    --shadow-color: rgba(0, 0, 0, 0.1);
+}
+
+
+.core-values {
+    color: var(--text-color);
+    max-width: 1200px;
+    margin: 100px auto;
+    padding: 40px 20px;
+    text-align: left;
+}
+
+.core-values>h2 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    display: flex;
+    align-items: center;
+    margin-bottom: 50px;
+    gap: 15px;
+}
+
+.core-values .accent {
+    display: inline-block;
+    width: 25px;
+    height: 25px;
+    background: var(--accent-color);
+    border-radius: 4px;
+}
+
+.values-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+    gap: 30px;
+}
+
+.value-card {
+    background: var(--bg-color);
+    padding: 40px 35px;
+    gap: 10px;
+    width: 530px;
+    height: 331px;
+    background: #FFFFFF;
+    border: 1px solid #191A23;
+    box-shadow: 0px 5px 0px #191A23;
+    border-radius: 45px;
+
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.value-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 25px rgba(0, 0, 0, 0.15);
+}
+
+.value-card>h3 {
+    font-size: 1.3rem;
+    font-weight: 600;
+    margin-bottom: 10px;
+    color: #000;
+}
+
+.value-card>p {
+    font-size: 1rem;
+    color: #555;
+    line-height: 1.6;
+}
+
+#fonunders-message {
+    background-color: #191A23;
+    color: white;
+    padding: 60px;
+    height: 70vh;
+    border-radius: 68px;
+    display: flex;
+}
+
+
+#fonunders-message p {
+    font-size: 1.5em;
+    line-height: 1.8;
+    margin: auto;
+    width: 60%;
+}
+
+#awards-header {
+    font-weight: 500;
+    font-size: 40px;
+    background-color: #B9FF66;
+    width: 524px;
+    height: 51px;
+    align-items: center;
+    padding: 0 7px;
+    border-radius: 7px;
+    margin-top: 102px;
+    margin-bottom: 0px;
+}
+
+#awards-subheader {
+    position: relative;
+    left: 50%;
+    font-size: 18px;
+    font-weight: 400;
+    width: 640px;
+    height: 69px;
+    margin-top: -74px;
+    margin-bottom: 130px;
+
+}
+
+
+
+#random-stuff {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 41px 60px;
+    gap: 30px;
+
+    width: 1234px;
+    height: 279px;
+
+    /* Green */
+    background-color: #B9FF66;
+    border: 1px solid #191A23;
+    box-shadow: 0px 5px 0px #191A23;
+    border-radius: 45px;
+    margin-bottom: 20px;
+
+}
+
+@media (max-width: 760px) {
+
+    body {
+        overflow-x: hidden;
+        margin: 0%;
+    }
+
+    #hamburger {
+        display: block;
+        width: 11%;
+        margin-right: 0%;
+    }
+
+    #hero {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+        margin-left: 0%;
+    }
+
+    #hero img {
+        margin: 20px 0;
+        width: 60%;
+        height: auto;
+    }
+
+
+    #journey-header {
+        font-weight: 500;
+        font-size: 40px;
+        background-color: #B9FF66;
+        width: 252px;
+        height: 51px;
+        align-items: center;
+        padding: 0 7px;
+        border-radius: 7px;
+        margin-top: 102px;
+        margin-left: 50px;
+        margin-bottom: 0px;
+
+        #journey-subheader {
+            position: static;
+            margin: 0%;
+            width: 100vw;
+            margin-left: 0%;
+            text-align: center;
+        }
+
+        .year {
+            top: 80px;
+        }
+
+        #journey .stages {
+            flex-direction: column;
+            width: 100%;
+            height: auto;
+            margin-left: 0;
+        }
+
+        #unique {
+            margin-left: 0px;
+        }
+
+        #ring2,
+        #ring1 {
+            display: none;
+        }
+
+        .value-card {
+            width: 100vw;
+        }
+
+        #awards-header {
+            width: 90vw;
+            font-size: small;
+        }
+
+        #awards-subheader {
+            position: static;
+            width: 90vw;
+            font-size: 18px;
+            font-weight: 400;
+            width: 90vw;
+            height: auto;
+            text-align: center;
+            margin-bottom: 130px;
+
+        }
+
+
+        #random-stuff {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+            padding: 41px 60px;
+            gap: 30px;
+            width: 100vw;
+            height: 80vh;
+        }
+    }
+}
